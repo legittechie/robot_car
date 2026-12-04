@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Robot Car</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="link_down">Link down</string>
+    <string name="no_paired">No paired Bluetooth devices</string>
+    <string name="forward">Forward</string>
+    <string name="left">Left</string>
+    <string name="stop">Stop</string>
+    <string name="right">Right</string>
+    <string name="back">Back</string>
+    <string name="remote">Remote</string>
+    <string name="demo">Demo</string>
+    <string name="line">Line</string>
+    <string name="override">Manual override</string>
+    <string name="estop">Emergency stop</string>
+    <string name="clear_stop">Clear stop</string>
+    <string name="joystick_label">Joystick</string>
+</resources>
